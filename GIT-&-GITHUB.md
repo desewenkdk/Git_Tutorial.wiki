@@ -54,7 +54,29 @@ Welcome to the Git_Tutorial wiki!
   * 아직 commit할 상황은 아닌데(개발중) 다른 버전의 코드를 봐야하는 경우
   * stage에 잠깐 쓰던 코드를 올려놓고, 다른 버전의 코드를 보고, 다시 stage에서 끌어오기. 
 
-## GIT, GITHUB 설치
+## GIT, GITHUB 관리
+* 버전관리 툴로 <b>SourceTree</b>를 애용하자.
 ### gitignore
 * 버전관리시 커밋을 무시할 파일들의 목록을 지정한다.
 * 주로 컴파일된 파일(.class, .obj등)
+
+### stage, commit
+* 항상, stage된 후 commit됨을 기억하자.
+* git reset 명령어를 통해, unstage할 수 있다.
+
+### tag
+* #### HEAD tag
+  * 현재 작업폴더가 바라보고 있는 버전을 의미함
+  * Source에서 이전 commit을 더블클릭해서 이동가능하다. (rollback) 이후에 branch를 나눠서 버전관리 수행.
+  * ![head - 최신](https://github.com/desewenkdk/Git_Tutorial/blob/master/head1.JPG)
+  * ![head가 이전](https://github.com/desewenkdk/Git_Tutorial/blob/master/head2.JPG)
+* #### master
+  * 기본 브랜치
+
+* #### origin
+  * 원격 저장소를 의미하는 alias, 이름변경 가능하다.
+  * origin/HEAD : 원격 저장소가 바라보는 버전. origin/master : 원격 저장소의 기본 브랜치
+
+### branch, merge, checkout
+* #### branch
+  * 
