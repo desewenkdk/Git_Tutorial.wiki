@@ -44,4 +44,11 @@ Welcome to the Git_Tutorial wiki!
 ## GIT - HASH
 * 매 버전마다 hash값을 <b>랜덤</b>으로 준다.
 * 다음 버전은 이전 버전의 hash값을 가리킨다.
+![hash 7자리](https://github.com/desewenkdk/Git_Tutorial/blob/master/%EC%BA%A1%EC%B2%98.JPG)
 
+### Local, Stage, repository
+* local에서 작업, Stage위에 올려진 파일들만 Repository에 올라갈 수 있다.
+
+* #### Stage사용 사례 
+  * 아직 commit할 상황은 아닌데(개발중) 다른 버전의 코드를 봐야하는 경우
+  * stage에 잠깐 쓰던 코드를 올려놓고, 다른 버전의 코드를 보고, 다시 stage에서 끌어오기. 
