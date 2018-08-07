@@ -12,9 +12,9 @@ Welcome to the Git_Tutorial wiki!
 * 사후관리
 
 ## WHY OPENSOURCE??
-정부 예산 대부분이 opensource에 지원됨(특정 기업에 특혜X)
-실력 증명자료(연봉협상)
-큰 규모의 프로젝트
+* 정부 예산 대부분이 opensource에 지원됨(특정 기업에 특혜X)
+* 실력 증명자료(연봉협상)
+* 큰 규모의 프로젝트
 
 ## 사례들
 ### google(white paper작성 -> 코드화(google) -> (퇴사직원)오픈소스화 -> 기존 구글제품의 도태, 오픈소스코드의 대세화)
