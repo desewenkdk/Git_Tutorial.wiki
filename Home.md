@@ -1,0 +1,47 @@
+Welcome to the Git_Tutorial wiki!
+
+
+## GIT & GITHUB
+
+### opensource : 아래 다섯가지가 모두 공개 및 모든 사용자에 의해 반영되는 s/w
+(보통은, commit권한은 프로젝트 관련자들한테만 제공.)
+* 기획/의도
+* 의사결정
+* 메뉴얼
+* 소스코드
+* 사후관리
+
+## WHY OPENSOURCE??
+정부 예산 대부분이 opensource에 지원됨(특정 기업에 특혜X)
+실력 증명자료(연봉협상)
+큰 규모의 프로젝트
+
+## 사례들
+### google(white paper작성 -> 코드화(google) -> (퇴사직원)오픈소스화 -> 기존 구글제품의 도태, 오픈소스코드의 대세화)
+	* MapReduce  -> Hadoop(Much better)
+	* BigTable -> HDFS -> HBase
+	* Google Code Search -> SourceGraph
+	* Borg -> Docker
+
+### 비개발자들도 버전관리용으로 Git을 사용한다.
+* ex) seoul-opengov/opengov, 백악관 각종정보
+
+
+## Version Control System
+ ### SVN : 파일마다 버전번호를 매겨서 따로따로 저장
+	-> 파일이 1개인 경우에만 가능…(여러개의 파일이 여러군데에 흩어져있으면...)
+ ### Client-server 
+*  저장소가 Server 1곳.(Central VCS server), server에서 최종버전 관리
+*  svn, cvs
+*  online상태가 아니면 개발불능
+*  branch가 Server에서만 생겨남, 관리가 안된다.
+*  매 버전마다(시간경과에 따른 수정) 파일을 전부 갖는다.
+### Distributed (GIT): 
+-  저장소가(repository) client마다 각각 존재함.
+-  매 버전마다 ‘snapshot만 갖는다.’(달라지지 않은 파일은 link만 갖는다.)
+
+
+## GIT - HASH
+* 매 버전마다 hash값을 <b>랜덤</b>으로 준다.
+* 다음 버전은 이전 버전의 hash값을 가리킨다.
+
