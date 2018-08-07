@@ -91,6 +91,8 @@ Welcome to the Git_Tutorial wiki!
     * 부모가 같지 않은 경우.
     * merge commit이 생성된다. 
     * 충돌은 수동으로 해결 후 원하는 branch에서 merge하자.
+    * ![](https://github.com/desewenkdk/Git_Tutorial/blob/master/3-way%20merge.JPG)
+
   * #### <color=red>제대로 추적이 되지 않아서 editor에서 소스가 바뀌지 않는 경우도 존재한다.</color>
 * #### checkout
   * head를 바꾸는 작업.
