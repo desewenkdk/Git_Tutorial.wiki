@@ -63,7 +63,8 @@ Welcome to the Git_Tutorial wiki!
 ### stage, commit
 * 항상, stage된 후 commit됨을 기억하자.
 * git reset 명령어를 통해, unstage할 수 있다.
-
+* local 변경사항은 항상 추적하지만, remote에서만 변경된 변경사항은 추적하지 않는다.
+  * fetch를 통해서 뭐가 바뀌었는지 확인하자.
 ### tag
 * #### HEAD tag
   * 현재 작업폴더가 바라보고 있는 버전을 의미함
@@ -85,7 +86,11 @@ Welcome to the Git_Tutorial wiki!
   * 
 * #### checkout
   * head를 바꾸는 작업.
-
+* #### pull
+  * 원격지의 버전이 높은 경우, 끌어다오기.
+### Issue
+* 질문 및 요구사항 게시판.
+* 담당자, label(글마다 달리는 태그), milestones
 ## Communication
 * Speaking 보다 Text, Drawing
 ### markdown
