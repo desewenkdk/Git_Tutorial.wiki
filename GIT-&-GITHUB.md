@@ -43,9 +43,10 @@ Welcome to the Git_Tutorial wiki!
 
 ## GIT - HASH
 * 매 버전마다 hash값을 <b>랜덤</b>으로 준다.
-* 다음 버전은 이전 버전의 hash값을 가리킨다.
+-> 번호로 매기게 되면, 여러명이 같이 개발시, 번호가 꼬이게 된다.
+* 다음 버전은 이전 버전의 hash값(부모 hash값)을 가리킨다.
 ![hash 7자리](https://github.com/desewenkdk/Git_Tutorial/blob/master/%EC%BA%A1%EC%B2%98.JPG)
-![](https://github.com/desewenkdk/Git_Tutorial/blob/master/%EC%BA%A1%EC%B2%981.JPG)
+![hash를 이용해서 이전 버전과 다른 사람들의 스냅샷을 구분](https://github.com/desewenkdk/Git_Tutorial/blob/master/%EC%BA%A1%EC%B2%981.JPG)
 ### Local, Stage, repository
 * local에서 작업, Stage위에 올려진 파일들만 Repository에 올라갈 수 있다.
 
@@ -53,3 +54,6 @@ Welcome to the Git_Tutorial wiki!
   * 아직 commit할 상황은 아닌데(개발중) 다른 버전의 코드를 봐야하는 경우
   * stage에 잠깐 쓰던 코드를 올려놓고, 다른 버전의 코드를 보고, 다시 stage에서 끌어오기. 
 
+### gitignore
+* 버전관리시 커밋을 무시할 파일들의 목록을 지정한다.
+* 주로 컴파일된 파일(.class, .obj등)
