@@ -1,7 +1,7 @@
 Welcome to the Git_Tutorial wiki!
 
 
-## GIT & GITHUB
+# GIT & GITHUB
 
 ### opensource : 아래 다섯가지가 모두 공개 및 모든 사용자에 의해 반영되는 s/w
 (보통은, commit권한은 프로젝트 관련자들한테만 제공.)
@@ -11,7 +11,7 @@ Welcome to the Git_Tutorial wiki!
 * 소스코드
 * 사후관리
 
-## WHY OPENSOURCE??
+## WHY OpenSource??
 * 정부 예산 대부분이 opensource에 지원됨(특정 기업에 특혜X)
 * 실력 증명자료(연봉협상)
 * 큰 규모의 프로젝트
@@ -79,4 +79,20 @@ Welcome to the Git_Tutorial wiki!
 
 ### branch, merge, checkout
 * #### branch
+  ![](https://github.com/desewenkdk/Git_Tutorial/blob/master/branch.JPG)
+* #### merge
+  * 충돌작업을 해결하고 합쳐야한다. 
   * 
+* #### checkout
+  * head를 바꾸는 작업.
+
+## Communication
+* Speaking 보다 Text, Drawing
+### markdown
+* markdown소스를 미리 작성해놓고 붙여넣어서 문서를 완성하자.
+* <http://marxi.co/#dancing-with-evernote/>
+* markdown문서 생성 툴 : [haroopad](http://pad.haroopress.com)
+### mockup
+* 그림 그려주는 툴.
+* <https://balsamiq.com/>
+* kakao : [Oven](https://ovenapp.io/)
