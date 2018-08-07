@@ -54,6 +54,7 @@ Welcome to the Git_Tutorial wiki!
   * 아직 commit할 상황은 아닌데(개발중) 다른 버전의 코드를 봐야하는 경우
   * stage에 잠깐 쓰던 코드를 올려놓고, 다른 버전의 코드를 보고, 다시 stage에서 끌어오기. 
 
+## GIT, GITHUB 설치
 ### gitignore
 * 버전관리시 커밋을 무시할 파일들의 목록을 지정한다.
 * 주로 컴파일된 파일(.class, .obj등)
