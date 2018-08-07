@@ -7,7 +7,7 @@ Welcome to the Git_Tutorial wiki!
 (보통은, commit권한은 프로젝트 관련자들한테만 제공.)
 * 기획/의도
 * 의사결정
-* 메뉴얼
+* **메뉴얼**
 * 소스코드
 * 사후관리
 
@@ -73,7 +73,7 @@ Welcome to the Git_Tutorial wiki!
   * ![head가 이전](https://github.com/desewenkdk/Git_Tutorial/blob/master/head2.JPG)
 * #### master
   * 기본 브랜치
-
+  * github페이지나, sourceTree에서 브랜치를 선택해서 보자
 * #### origin
   * 원격 저장소를 의미하는 alias, 이름변경 가능하다.
   * origin/HEAD : 원격 저장소가 바라보는 버전. origin/master : 원격 저장소의 기본 브랜치
@@ -83,14 +83,21 @@ Welcome to the Git_Tutorial wiki!
   ![](https://github.com/desewenkdk/Git_Tutorial/blob/master/branch.JPG)
 * #### merge
   * 충돌작업을 해결하고 합쳐야한다. 
-  * 
+  * ##### Fast-foward merge
+    * 부모가 같은 경우, (master)부모 포인터만 이동한다.
+    * 별도의 commit이 생성되지 않는다.
+    
+  * ##### 3-Way Merge
+    * 부모가 같지 않은 경우.
+    * merge commit이 생성된다. 
+    * 충돌은 수동으로 해결 후 원하는 branch에서 merge하자.
+  * #### <color=red>제대로 추적이 되지 않아서 editor에서 소스가 바뀌지 않는 경우도 존재한다.</color>
 * #### checkout
   * head를 바꾸는 작업.
 * #### pull
   * 원격지의 버전이 높은 경우, 끌어다오기.
-### Issue
-* 질문 및 요구사항 게시판.
-* 담당자, label(글마다 달리는 태그), milestones
+  * push하기 전에 pull을 하지 않으면 push가 안된다...
+
 ## Communication
 * Speaking 보다 Text, Drawing
 ### markdown
@@ -101,3 +108,28 @@ Welcome to the Git_Tutorial wiki!
 * 그림 그려주는 툴.
 * <https://balsamiq.com/>
 * kakao : [Oven](https://ovenapp.io/)
+
+## Github with EveryBody
+### Fork
+* repository를 통째로 copy해온다.
+* repository의 모든 권한을 갖는다.(수정 권한이 없는 코드를 만지고 싶을 때......)
+* ***매우 권장***
+
+### pull request
+* fork해온 repository의 원작자에게 수정사항을 받아들여달라 요청.
+* 원작자에게 email로 알려주고, 받아들여지면 이메일이 온다. committer에 추가된다.
+
+### Issue
+* 질문 및 요구사항 게시판.
+* 담당자, label(글마다 달리는 태그), milestones
+
+### Unit Test
+* open source프로젝트에서 필수적으로 test code를 만든다.
+* 수정사항을 만들었으면 반드시 test code도 작성해야 한다.(없으면 reject)
+* #### Travis CI
+  * open source에 한해서, github의 pull request마다 테스팅을 무료로 해준다.
+  * docker기반으로 작동, 가상머신들을 돌려서 테스팅한다.
+
+* #### Codecov
+  * code coverage를 표시한다 - 테스트코드가 테스트를 얼마나 해주는지 확인
+  * 테스트코드를 작성하지 않으면 code coverage가 떨어진다....
