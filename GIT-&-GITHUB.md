@@ -99,6 +99,8 @@ Welcome to the Git_Tutorial wiki!
 * #### pull
   * 원격지의 버전이 높은 경우, 끌어다오기.
   * push하기 전에 pull을 하지 않으면 push가 안된다...
+  * 이러한 원리로, 미리 프로젝트를 원격으로 생성한 후, 로컬 리파지토리를 푸시하고 싶은 경우, 애로사항이 생길 수 있다.</b>
+  =><color = red> 리파지토리를 원격에서 생성할 경우, 초기화를 시키지 말고(gitignore등의 설정파일을 초기화 하면서 최초 커밋 생성을 묻는데, 체크해제한다.)빈 리파지토리로 생성한 후, 로컬리파지토리를 원격에 푸시하자!</color>
 
 ## Communication
 * Speaking 보다 Text, Drawing
