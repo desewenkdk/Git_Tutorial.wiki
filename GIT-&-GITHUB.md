@@ -60,11 +60,13 @@ Welcome to the Git_Tutorial wiki!
 * 버전관리시 커밋을 무시할 파일들의 목록을 지정한다.
 * 주로 컴파일된 파일(.class, .obj등)
 
+
 ### stage, commit
 * 항상, stage된 후 commit됨을 기억하자.
 * git reset 명령어를 통해, unstage할 수 있다.
 * local 변경사항은 항상 추적하지만, remote에서만 변경된 변경사항은 추적하지 않는다.
   * fetch를 통해서 뭐가 바뀌었는지 확인하자.
+
 ### tag
 * #### HEAD tag
   * 현재 작업폴더가 바라보고 있는 버전을 의미함
@@ -81,6 +83,7 @@ Welcome to the Git_Tutorial wiki!
 ### branch, merge, checkout
 * #### branch
   ![](https://github.com/desewenkdk/Git_Tutorial/blob/master/branch.JPG)
+
 * #### merge
   * 충돌작업을 해결하고 합쳐야한다. 
   * ##### Fast-foward merge
@@ -102,6 +105,10 @@ Welcome to the Git_Tutorial wiki!
   * 이러한 원리로, 미리 프로젝트를 원격으로 생성한 후, 로컬 리파지토리를 푸시하고 싶은 경우, 애로사항이 생길 수 있다.</b>
   =><color = red> 리파지토리를 원격에서 생성할 경우, 초기화를 시키지 말고(gitignore등의 설정파일을 초기화 하면서 최초 커밋 생성을 묻는데, 체크해제한다.)빈 리파지토리로 생성한 후, 로컬리파지토리를 원격에 푸시하자!</color>
 
+### 기타 명령어들
+* #### branch, diff
+  * git branch -a
+  * ![]()
 ## Communication
 * Speaking 보다 Text, Drawing
 ### markdown
