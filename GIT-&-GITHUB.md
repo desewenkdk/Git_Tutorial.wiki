@@ -125,6 +125,9 @@ Welcome to the Git_Tutorial wiki!
 * repository를 통째로 copy해온다.
 * repository의 모든 권한을 갖는다.(수정 권한이 없는 코드를 만지고 싶을 때......)
 * ***매우 권장***
+* fork를 해온 다음에 contribute를 요청하기 위해서는, 
+  * 1.master branch는 fork해온 상태 그대로 둔다.
+  * 2.새로 branch를 만들어서 원작자의 버전에서 뭐가 달라졌는지 서로 비교 가능하도록 새 branch에 수정사항을 반영한다. 
 
 ### pull request
 * fork해온 repository의 원작자에게 수정사항을 받아들여달라 요청.
